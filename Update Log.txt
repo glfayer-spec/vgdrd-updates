@@ -5,6 +5,7 @@ v0.1b rev 5
 23 December 2026
 - New opening: the four development kits fly in, spin around each other and then each goes to its own company, with sound. Any key skips it, and you can turn it off in System Configuration.
 - About: Garrett Stewart is also listed as a game developer and dev software developer.
+- About: Aidan Rosenberg's two roles are on separate lines.
 
 v0.1b rev 4
 22 December 2026
