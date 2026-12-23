@@ -4,8 +4,15 @@ What changed in every version
 v0.1b rev 5
 23 December 2026
 - New opening: the four development kits fly in, spin around each other and then each goes to its own company, with sound. Any key skips it, and you can turn it off in System Configuration.
-- About: Garrett Stewart is also listed as a game developer and dev software developer.
+- About: Garrett Stewart is also listed as a game developer, dev software developer and GameCube devkit owner (SN-TDEV).
 - About: Aidan Rosenberg's two roles are on separate lines.
+- Search understands questions the way you type them. "Component out", "YPbPr" and "component cables" now mean the same thing, and extra words no longer confuse it.
+- New answers with the exact commands: component video, a retail game in component video, and RGB.
+- Six more debugger answers, such as changing a register or removing a breakpoint.
+- When only a manual has the answer, the best sentence from it comes first.
+- Follow-up questions such as "and in component?" or "how do I replace it?" work better.
+- Scripts & Commands: the reset codes for retail games, component video and Open PS2 Loader are now at the top, and every answer with a command to copy is listed.
+- Scripts & Commands: "On the TOOL PS2 itself" now also lists everything you can type on the kit, such as ./dsreset 2 100 for a retail game and ./dsreset 12 100 for component video.
 
 v0.1b rev 4
 22 December 2026
