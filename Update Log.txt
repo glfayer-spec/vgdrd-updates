@@ -1,6 +1,11 @@
 Video Game Development Resource Database: Update Log
 What changed in every version
 
+v0.1b rev 5
+23 December 2026
+- New opening: the four development kits fly in, spin around each other and then each goes to its own company, with sound. Any key skips it, and you can turn it off in System Configuration.
+- About: Garrett Stewart is also listed as a game developer and dev software developer.
+
 v0.1b rev 4
 22 December 2026
 - PS2 now has two sections: PS2 TOOL and PS2 Testing. Ask the TEST has its own guides on test discs, repairs, Sony's submission rules and more.
