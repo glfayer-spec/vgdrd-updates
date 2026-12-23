@@ -1,0 +1,19 @@
+Video Game Development Resource Database: Update Log
+What changed in every version
+
+v0.1b
+22 December 2026
+- First version of the Video Game Development Resource Database. PS2 TOOL Module is its first part.
+- AI is now a choice in the installer. The app does not need AI to work, and without it the app says clearly that it uses none.
+- The installer lists what is planned: Nintendo, Xbox, Sega and more Sony dev kits.
+- Update log, opened from the version number on the main menu or in About.
+- Ready for small updates that keep your conversations and settings.
+
+v2.1 to v2.2.3 ALPHA
+22 December 2026
+- Short answers first, with choices when the question is not clear. New questions jump straight to their answer.
+- Twelve categories on the Ask the TOOL screen, and more documents.
+- About page with credits and our story, and the Terms and Conditions.
+- Settings for animation and for the question box at the top or bottom.
+- Bigger buttons, scrolling fixed in the Browser, and animation and startup sound fixed on Windows.
+- Windows setup became a single file with a choice of folder and shortcuts.
