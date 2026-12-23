@@ -1,9 +1,45 @@
 Video Game Development Resource Database: Update Log
 What changed in every version
 
+v0.1b rev 4
+22 December 2026
+- PS2 now has two sections: PS2 TOOL and PS2 Testing. Ask the TEST has its own guides on test discs, repairs, Sony's submission rules and more.
+- Many new documents: service manuals for the 30000, 39000, 50000 and 70000 consoles, repair guides and research papers.
+- Answers and guides now show commands and code you can copy, such as a full IP address setup.
+- Web addresses can be clicked, including where to download Open PS2 Loader.
+- Every original document can be saved from the Browser.
+- New startup that moves like the real PS2 one, new startup sound and new memory cards. Saved conversations are now called History.
+- Shutting down is explained correctly: the TOOL PS2 turns itself off.
+- Scripts & Commands now lists 269 commands. Click one to see what it does, its options and an example.
+- New program icon with the Xbox, PS2, GameCube and Dreamcast development kits.
+- USB controllers work as soon as you plug them in, including wired Xbox 360 controllers on a Mac. An on-screen keyboard appears when you type with one.
+- New question: how to check the condition of a TOOL PS2.
+- New "Contribute to the community" button on the first screen, to send us files and ideas.
+- Search understands short and misspelled questions, and gives the best answer straight away.
+- The app and the installers now explain what turning on AI does.
+- If you use AI with "Only these documents", the app now checks each answer against the documents before showing it.
+- The update log now lists every revision.
+
+v0.1b rev 3
+22 December 2026
+- The app checks for new versions when it opens and tells you when there is one. You can turn this off in System Configuration.
+
+v0.1b rev 2
+22 December 2026
+- Back now goes one step back, for example from an answer to the category you opened it from.
+- The About text was updated.
+
+v0.1b rev 1
+22 December 2026
+- New name: Video Game Development Resource Database.
+- New first screen with PlayStation, Nintendo, Xbox and Sega.
+- Redrawn PS2 menus and backgrounds, a new startup and a new program icon.
+- Windows: a real installer and uninstaller, and a program you can open like any other.
+- Searching for CAD files, 3D printing and replacement parts now finds the right files.
+
 v0.1b
 22 December 2026
-- First version of the Video Game Development Resource Database. PS2 TOOL Module is its first part.
+- First version of the Video Game Development Resource Database. PlayStation 2 is its first part.
 - AI is now a choice in the installer. The app does not need AI to work, and without it the app says clearly that it uses none.
 - The installer lists what is planned: Nintendo, Xbox, Sega and more Sony dev kits.
 - Update log, opened from the version number on the main menu or in About.
