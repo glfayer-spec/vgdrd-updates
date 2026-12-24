@@ -8,6 +8,9 @@ v0.2b
 - GameCube answers, step-by-step guides and 74 commands you can copy, in twelve categories.
 - GameCube look: its own startup with a rolling cube, a cube menu that turns to each screen, memory card screens and its own sounds. Controllers and the on-screen keyboard work there too.
 - The Nintendo list now shows NES, SNES, N64, GameCube, Wii, Wii U, Switch and Switch 2 Development. Only GameCube opens for now.
+- The pictures and diagrams of the GameCube web manuals (more than 330) are now shown in their pages.
+- With a mouse, no box on the first screens lights up until you point at it. With keys or a controller one is always lit.
+- GameCube menu: arrows around the cube turn it with a click of the mouse.
 - The Sega logo on the first screen now looks like the real one.
 - About: the credits now say PS2 TOOL owner.
 - The installers let you choose PS2, GameCube or both. This small update adds GameCube for everyone who already has the app.
