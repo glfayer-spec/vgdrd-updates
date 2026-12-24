@@ -1,6 +1,15 @@
 Video Game Development Resource Database: Update Log
 What changed in every version. All versions so far are Internal versions, not a public release.
 
+v0.4b rev 1
+24 December 2026 - Internal version
+- PS2 TOOL: 45 new documents, all searchable. They cover online play (SCE-RT, Medius and SN Systems' network kit), CodeWarrior's extra tools, Sony's 11 Tools & Middleware newsletters from 2000 to 2003, the lists of licensed tool makers and Sony's old licensing and developer support pages.
+- PS2 TOOL: new step-by-step guides and more than 30 new answers about online play, network tools, finding slow code and how studios became licensed. About 1,300 more functions can be looked up.
+- Two new folders in the Browser: "Online Play (SCE-RT, Medius, NDK)" and "Sony Newsletters & Licensing".
+- Game Boy Advance: the background slides smoothly now, on Mac and Windows. History, Documents and Saving Games now show a real-looking dark grey cartridge.
+- Dreamcast: the Files picture in the menu now looks like a VMU.
+- Typing a function name such as OSReport or GXInit finds its page more often.
+
 v0.4b
 23 December 2026 - Internal version
 - New: Dreamcast Development. The Sega box on the first screen is open now. Master System, Genesis and Saturn are listed there for later.
