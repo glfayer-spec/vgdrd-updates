@@ -17,6 +17,8 @@ v0.2b
 - The installers let you choose PS2, GameCube or both. This small update adds GameCube for everyone who already has the app.
 - PS2 keeps its own answers and look.
 - Windows: the opening with the development kits now plays, with its sound. The app first asks for a click or a key, because Edge and Chrome keep sound off until then. You can also skip the opening there.
+- CAD Files in PS2 TOOL: a 3D preview of all 12 parts. Turn them with the mouse, the arrow keys or a controller, and zoom in. Answers about CAD files open the right part.
+- The picture of the TOOL, where you choose between PS2 TOOL and PS2 Testing, now has the shape of the real machine.
 - Pressing a key while the app is still loading no longer skips the first screen.
 
 v0.1b rev 5
