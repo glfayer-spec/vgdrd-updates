@@ -1,6 +1,32 @@
 Video Game Development Resource Database: Update Log
 What changed in every version. All versions so far are Internal versions, not a public release.
 
+v0.4b
+23 December 2026 - Internal version
+- New: Dreamcast Development. The Sega box on the first screen is open now. Master System, Genesis and Saturn are listed there for later.
+- 217 Dreamcast documents with more than 16,000 pages, all searchable: the dev kit, CodeScape and GD Workshop guides, the Shinobi, Ninja, Kamui 2 and Audio64 libraries, the VMU manual, hardware, network and GameSpy manuals, Sega's rules, the compilers, the headers and 71 sets of training slides. You can save every original.
+- Dreamcast answers, step-by-step guides, 40 commands you can copy and more than 900 functions, in twelve categories. There is a photo album with diagrams from the manuals.
+- Dreamcast look: its own startup with a bouncing ball and a swirl, a menu under a blue sky with a controller, a VMU, an alarm clock and a gear, two VMUs for History and Documents, and its own sounds.
+- The installers let you choose PS2, GameCube, Game Boy Advance and Dreamcast. This small update adds Dreamcast for everyone who already has the app.
+
+v0.3b
+23 December 2026 - Internal version
+- New: Game Boy Advance Development, under Nintendo. It covers the SDK 4.0, the IS-AGB-EMULATOR, ProDG and CodeWarrior: setup, programming, graphics, sound, saving, link cable, infrared, debugging and Nintendo's rules.
+- 74 Game Boy Advance documents with more than 5,000 pages, all searchable: the programming, backup, sound and system call manuals, the processor and compiler manuals, the headers, the samples and the source of the Yoshi and Dolphin demos. You can save every original.
+- Game Boy Advance answers, step-by-step guides, 34 commands you can copy and more than 260 functions and registers, in twelve categories.
+- Game Boy Advance look: its own startup with flying letters, a handheld whose screen is the menu (its D-pad and buttons work too), letters and pictures made of dots, Game Paks for History and Documents, and its own sounds.
+- GameCube: every category has its own 3D picture that turns when you point at it, such as a dev kit, a small disc and a controller.
+- PS2: the categories are small again, all in sight at once, with a clear background. The suggestions fit without scrolling.
+- The installers let you choose PS2, GameCube and Game Boy Advance. This small update adds Game Boy Advance for everyone who already has the app.
+
+v0.2b rev 1
+23 December 2026 - Internal version
+- The picture of PS2 Testing, where you choose between PS2 TOOL and PS2 Testing, now has the shape of the real TEST unit on its stand. It matches the picture of the TOOL.
+- Ask the TOOL and Ask the TEST: the categories now look like the saves on a PS2 memory card. Each one has its own 3D picture that turns when you point at it, with its name below.
+- Browser: the documents are sorted into folders, such as CodeWarrior, Libraries, Code and Talks. Searching for the name of a document finds it in any folder.
+- PS2 screens with the towers: the spinning triangles are gone. The towers stay in place and only go up and down.
+- If you installed v0.2b early on, this update also brings what was added to it later, such as the 3D preview of the CAD files and the opening on Windows.
+
 v0.2b
 23 December 2026 - Internal version
 - New: Nintendo opens, with GameCube Development as its first part. It covers the GDEV, TDEV, GBOX, DDH, NPDP and NR Reader kits: setup, FAQs, programming, debugging, discs, network and Nintendo's submission rules.
