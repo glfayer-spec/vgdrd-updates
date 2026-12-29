@@ -1,6 +1,71 @@
 Video Game Development Resource Database: Update Log
 What changed in every version. All versions so far are Internal versions, not a public release.
 
+v0.6b
+29 December 2026 - Internal version
+- New: Genesis Development, with three sections to choose from: Genesis, Genesis 32X and Genesis CD.
+- New: Master System Development. All of Sega is open now.
+- New: PS3 Development, under PlayStation.
+- New: Sega NAOMI, the arcade version of the Dreamcast. Dreamcast now has two sections to choose from: Dreamcast and Sega NAOMI, each with a picture of the machine.
+- New: Atari, with the Jaguar open. Atari 2600, 5200, 7800 and XEGS are listed for later.
+- Atari Jaguar: setup of the development system and the Alpine board, the debugger and tools, Tom and Jerry, the object list, the blitter, sound, controllers, CD-ROM, Cinepak and Atari's rules. 48 documents, 44 guides and 49 commands, a photo album, and its own startup, menu and sounds.
+- New: Xbox 360 Development, under Xbox.
+- Xbox 360: which kit is which, connecting and recovering a kit, the launcher, Neighborhood, copying and starting games, Visual Studio, PIX, crash dumps, graphics, sound, Kinect, Xbox LIVE, disc images and Microsoft's rules. 280 documents from the XDK of September 2013 with 116 white papers, 51 guides and 34 commands, a photo album, and its own startup, menu and sounds. History and Documents are memory units.
+- NAOMI: setup of the development board, the debugger, error numbers, test mode and credits, flash, DIMM and GD-ROM boards, JVS controls, the Kunoichi SDK, the NAOMI 2 and Sega's arcade rules. 219 documents, 44 guides in English and 39 commands. Most of the original papers are Japanese.
+- The NAOMI has its own startup, menu, sounds, photo album, and a ROM cartridge and a GD-ROM for History and Documents.
+- Genesis, Master System and PS3 hold 650 documents with more than 34,000 pages, all searchable, and you can save every original file.
+- Genesis: the Sega Development System, SNASM68K, the software, sound and technical manuals, technical bulletins, Sega's rules and the service manuals.
+- Genesis 32X: the 32X Target, the hardware manual, the sound tools, EPROM and SRAM test cartridges, known problems and repair.
+- Genesis CD: the CTrac CD emulator and disc tools, the BIOS and software manuals, burning discs, Sega's rules and repair.
+- Master System: the software manual with code for the pads, the Light Phaser and the trackball, and repair of both models.
+- PS3: setup of the DECR-1000, DECR-1400 and the Debugging Station, Target Manager, ProDG and Tuner, all libraries of SDK 4.7, Cell and RSX manuals, PlayStation Network, disc making and Sony's rules.
+- These sections have step-by-step guides, short answers, commands you can copy, twelve categories and a photo album: 129 guides, 96 commands and 101 pictures.
+- New startups, menus and sounds for the Master System, the Genesis and the PS3. History and Documents are a cartridge and a card on the Master System, cartridges on the Genesis and 32X, discs on the Genesis CD, and hard drives on the PS3.
+- Search: a question written exactly like the title of a guide always opens that guide.
+- Heavy scans and slides take less space now. Every page looks the same and has the same words.
+- Fixed: Japanese pages in three N64 documents (NIFF and the sample programs) showed wrong letters.
+- The installers let you choose the new consoles too. This small update adds them for everyone who already has the app.
+
+v0.5b rev 1
+27 December 2026 - Internal version
+- Fixed: in the First Day Demo, the Memory Card slots on the front of the PS2 TOOL were in the wrong place. Now both are on the left, one above the other, with the two controller ports beside them, as on the real DTL-T10000.
+
+v0.5b
+27 December 2026 - Internal version
+- New: six more consoles. SNES, N64 and DS are under Nintendo. PSX and PSP are under PlayStation. Saturn is under Sega.
+- The new sections hold 756 documents with more than 53,000 pages, all searchable, and you can save every original file.
+- SNES: both books of the Development Manual, Super FX, SA-1 and DSP1, the SSBUG debugger, sound and tile tools, and the Virtual Boy manual and samples.
+- N64: the programming and function manuals, setup of the Partner, SGI Indy, IS-Viewer and SN64 kits, NuSystem, sound and model tools, the 64DD, CodeWarrior and Nintendo's rules.
+- DS: the TWL-SDK for DS and DSi, the programming manuals, dev kit setup, 3D, sound and wireless guides, Lot Check papers and training slides.
+- PSX: the DTL-H2000 and DTL-H2500 boards, the CD emulator, Library 4.7, disc making, CodeWarrior, PocketStation, technical notes and service manuals.
+- PSP: SDK 1.5, the PSP TOOL, the Testing Tool, the debugger, network, sound, movies and master discs. The PSP papers that were in the PS2 sections are here now.
+- Saturn: the CartDev, Target Box, Sound Box and Psy-Q, the SGL and basic libraries, every chip manual, the Virtual CD, burning discs, sound and graphics tools, 51 technical bulletins, Sega's rules and the service manual.
+- Each new console has step-by-step guides, short answers, commands you can copy, twelve categories and a photo album: 255 guides, 218 commands and 133 pictures.
+- Each has its own startup, menu, sounds and icons. History and Documents are Game Paks on the SNES, Controller Paks on the N64, DS Cards, PSX memory cards, Memory Sticks on the PSP, and memory cartridges on the Saturn.
+- New startups for the SNES, N64 and DS, with the real logos, the word Development in matching letters, and better animation. The PS2 TOOL in the opening and on the app icon has the PlayStation logo, and the Game Boy Advance section is now called GBA Development.
+- The installers let you choose the consoles you want. This small update adds the six new ones for everyone who already has the app.
+- Updates: the pop-up now has an Update now button that downloads the right file for you. On a Mac it also checks the download and opens it. The first screen keeps a notice until you update.
+- View the actual document: after "Read the full guide" or a numbered source you can open the real page of the manual, with the text the answer came from highlighted.
+- Read the full guide: opens at the part your answer came from, highlighted.
+- PS2 TOOL: a new category, First Day Demo. An interactive, animated walk through the first things to do with a new TOOL, step by step, with the page of the manual behind every step.
+- Reading: zoom in and out in every document with the - and + buttons, the keyboard, the mouse wheel or a controller. Text starts smaller, and the app remembers your size.
+- Browser: every document has its own Save button.
+- PS2: 20 more documents, about 690 pages that were scrambled or empty can now be read, and the newer edition of the manual for the TOOL PS2's web page.
+- Fixed: turning pages in the text of a document left a grey page.
+
+v0.4b rev 2
+25 December 2026 - Internal version
+- PS2 TOOL: the manual for the TOOL PS2's own web page (Administration Tools) is now the newer edition, taken from the Linux side of a TOOL PS2. It adds the PC Card page, sending a host name to the router, and more error messages.
+- PS2 TOOL: new answers about the PC Card page and the host name.
+- PS2 TOOL: the default login of the Development TOOL web server (Administrator / Administrator) is easier to find.
+- View the actual document: after "Read the full guide" or a numbered source you can open the real page of the manual, with the text the answer came from highlighted. Works for PDF, Word and PowerPoint documents. Text files show their text with the same highlighting.
+- Read the full guide: opens at the part your answer came from, highlighted.
+- Fixed: turning pages in the text of a PDF, Word or PowerPoint document left a grey page.
+- Fixed: the buttons at the bottom were cut off when there were many of them.
+- 20 more documents: two Sony talks from 1999 that are pictures only, starting guides about mip mapping, colour channels, 60 Hz in PAL countries and moving to PS2, GameCube message and language lists, GX state, memory card icons and early Wii Remote papers.
+- About 690 pages that were scrambled or empty can now be read and searched.
+- Browser: every document has its own Save button. The guides, command lists, notes and photo albums were made for this app and have no original file, so their text is saved.
+
 v0.4b rev 1
 24 December 2026 - Internal version
 - PS2 TOOL: 45 new documents, all searchable. They cover online play (SCE-RT, Medius and SN Systems' network kit), CodeWarrior's extra tools, Sony's 11 Tools & Middleware newsletters from 2000 to 2003, the lists of licensed tool makers and Sony's old licensing and developer support pages.
