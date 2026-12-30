@@ -1,6 +1,23 @@
 Video Game Development Resource Database: Update Log
 What changed in every version. All versions so far are Internal versions, not a public release.
 
+v0.6b rev 1
+29 December 2026 - Internal version
+- New: short openings for PS2 TOOL, PS2 TEST, Genesis, Genesis 32X and Genesis CD, each with its own animation and sound. They play when you choose the section. Any key or click skips them.
+- Atari Jaguar: a new opening with the eyes of a jaguar in the dark, a new roar, and the Jaguar Development logo is no longer cut off on the Mac.
+- Genesis: the cartridges in Browse are redrawn to look like the real ones.
+- The main menus show plain Enter and Back controls now, not the PlayStation buttons. Inside a console you still see the buttons of that console.
+- New on the main screen: Arcade, with Sega NAOMI, and Other Consoles, with Atari in it. Dreamcast is a console of its own under Sega again, and the Katana logo is part of its startup now.
+- Dreamcast: the controller on Ask looks like the real one now.
+- Atari: the console names are shorter, for example 2600 Development.
+- The PlayStation logo on the PS2 TOOL in the opening and the app icon is a little smaller, so it has space on both sides.
+- The section called PSX was about the PS1. It is called PS1 now, with a new startup, menu and sounds. PSX and PS Vita are listed under PlayStation for later.
+- Xbox 360: a new startup, menu and sounds in the style of the first dashboard, with blades that slide. The main choice on each page is a big button.
+- First Day Demo: it now shows the rarer PC card (PCI-815VE) with the blue VGA socket, keyboard and mouse ports, and says that the 15-pin port under S-Video is sync on green.
+- Genesis: a new startup. Dash, a blue hare in 16-bit style, shoots across the screen, skids to a stop and is gone again, and a choir sings the name.
+- Every startup melts straight into its menu. The dark flash in between is gone. Saturn's menu no longer jumps in.
+- The Nintendo logo on the main screen has the same size on Windows and the Mac now, and the Atari logo flies in the background with the others.
+
 v0.6b
 29 December 2026 - Internal version
 - New: Genesis Development, with three sections to choose from: Genesis, Genesis 32X and Genesis CD.
