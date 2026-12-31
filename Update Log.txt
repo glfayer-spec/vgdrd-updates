@@ -1,6 +1,29 @@
 Video Game Development Resource Database: Update Log
 What changed in every version. All versions so far are Internal versions, not a public release.
 
+v0.8b
+30 December 2026 - Internal version
+- New: Wii Development, under Nintendo. 308 documents from the Revolution SDK 3.3, 44 short guides, a command list and more than 2,400 functions you can look up by name.
+- New: Xbox Development for the first Xbox, under Xbox. 121 documents from the XDK and CRI, 48 short guides, a command list and more than 2,800 functions.
+- New: 3DO Development, under Other Consoles next to Atari. 25 manuals, 42 short guides, a command list and 900 functions. It has its own startup, menu, sounds and discs in the style of the console.
+- Fixed: the sound of the whole app could stay off after the app was open for a long time. It comes back by itself now.
+- Answers appear faster, and the installed app takes less space.
+- In Wii, DS and other light sections, code in answers is easier to read.
+- Sega Model: the main menu is easier to read.
+
+v0.7b
+30 December 2026 - Internal version
+- New: Sega Model Development, under Arcade next to Sega NAOMI. It covers the chips of the Model 1, Model 2 and Model 3 boards.
+- It has 22 manuals and data sheets, 43 short guides with answers, a command list and 17 diagrams.
+- Its menu looks like the service menu of the boards. The startup shows the Sega logo, then MEMORY TEST, ROM CHECK OK and SOUND BOARD OK.
+- Ask, Browse, View the actual document and Save in original format work the same as in the other sections.
+- The setup files are packed better, so the new documents fit and everything takes less space to download.
+
+v0.6b rev 2
+30 December 2026 - Internal version
+- Fixed: the turning pictures in the menu stopped moving when you left a console and came back. This was on Xbox 360, N64, Wii, Master System, Genesis, Genesis 32X, Genesis CD and NAOMI.
+- Fixed: on Xbox 360 the picture also stopped when you went back to a page you had already opened, for example Ask.
+
 v0.6b rev 1
 29 December 2026 - Internal version
 - New: short openings for PS2 TOOL, PS2 TEST, Genesis, Genesis 32X and Genesis CD, each with its own animation and sound. They play when you choose the section. Any key or click skips them.
